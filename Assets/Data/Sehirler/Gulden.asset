@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9eae738d71188c14ab3b67445aaceb42, type: 3}
+  m_Name: Gulden
+  m_EditorClassIdentifier: Assembly-CSharp::CitySO
+  sehirAdi: Gulden
+  sehirAciklamasi: "Bar\u0131\u015F diyar\u0131 olarak an\u0131lan Dossos'un en kuzeyinde
+    k\xF6yden hallice bir \u015Fehir\n"
+  fiyatCarpani: 1
+  pazarVarMi: 1
+  kolePazariVarMi: 0
+  demirciVarMi: 1
+  doktorVarMi: 1
